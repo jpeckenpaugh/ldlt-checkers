@@ -1,5 +1,6 @@
 #![no_std]
 #![forbid(unsafe_code)]
+#![allow(clippy::needless_range_loop)]
 
 //! Pure `#![no_std]` English Draughts (Checkers) rules & Alpha-Beta Minimax engine (`checkers_sm.rs`).
 //!
